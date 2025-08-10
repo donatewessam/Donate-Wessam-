@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تبرعات لعلاج وسام</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 20px auto;
+      background: #f9f9f9;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #0066cc;
+    }
+    p.description {
+      text-align: center;
+      font-size: 1.1em;
+      margin-bottom: 30px;
+      line-height: 1.4em;
+    }
+    .wallet {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      margin-bottom: 20px;
+      padding: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      direction: ltr;
+    }
+    .details {
+      flex-grow: 1;
+      margin-left: 15px;
+      direction: rtl;
+      text-align: right;
+    }
+    .currency {
+      font-weight: bold;
+      font-size: 1.2em;
+      margin-bottom: 5px;
+    }
+    .address {
+      font-family: monospace;
+      word-break: break-all;
+      background: #eee;
+      padding: 5px 8px;
+      border-radius: 4px;
+      cursor: pointer;
+      user-select: all;
+    }
+    .qr {
+      width: 80px;
+      height: 80px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9em;
+      color: #666;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <h1>تبرعات لعلاج وسام</h1>
+  <p class="description">
+    وسام يحتاج إلى إجراء جراحة عاجلة في العمود الفقري بسبب تآكل الفقرات الذي أفقده القدرة على العمل.<br />
+    المبلغ المطلوب يغطي تكاليف العملية والعلاج، إضافة إلى مصاريف المعيشة والبيت والأطفال.<br />
+    دعمكم قد يعيد له الأمل والحياة.
+  </p>
+
+  <div class="wallet">
+    <div class="details">
+      <div class="currency">بيتكوين (BTC)</div>
+      <div class="address" onclick="copyToClipboard('bc1qp5y976x2da3cppl3ax5v42k42sqjdz332wegme')">bc1qp5y976x2da3cppl3ax5v42k42sqjdz332wegme</div>
+    </div>
+    <img class="qr" src="https://chart.googleapis.com/chart?chs=150x150&cht=qr&chl=bc1qp5y976x2da3cppl3ax5v42k42sqjdz332wegme" alt="QR BTC" />
+  </div>
+
+  <div class="wallet">
+    <div class="details">
+      <div class="currency">إيثيريوم (ETH)</div>
+      <div class="address" onclick="copyToClipboard('0x48De64Df634c9eFEAFc4107CFfFD2CCAddD91b66')">0x48De64Df634c9eFEAFc4107CFfFD2CCAddD91b66</div>
+    </div>
+    <img class="qr" src="https://chart.googleapis.com/chart?chs=150x150&cht=qr&chl=0x48De64Df634c9eFEAFc4107CFfFD2CCAddD91b66" alt="QR ETH" />
+  </div>
+
+  <div class="wallet">
+    <div class="details">
+      <div class="currency">USDT (TRC20)</div>
+      <div class="address" onclick="copyToClipboard('TPp65hEQmPfriLi28RH1ZXioJNwUDiLvVN')">TPp65hEQmPfriLi28RH1ZXioJNwUDiLvVN</div>
+    </div>
+    <img class="qr" src="https://chart.googleapis.com/chart?chs=150x150&cht=qr&chl=TPp65hEQmPfriLi28RH1ZXioJNwUDiLvVN" alt="QR USDT TRC20" />
+  </div>
+
+  <div class="wallet">
+    <div class="details">
+      <div class="currency">BNB (BSC)</div>
+      <div class="address" onclick="copyToClipboard('0x48De64Df634c9eFEAFc4107CFfFD2CCAddD91b66')">0x48De64Df634c9eFEAFc4107CFfFD2CCAddD91b66</div>
+    </div>
+    <img class="qr" src="https://chart.googleapis.com/chart?chs=150x150&cht=qr&chl=0x48De64Df634c9eFEAFc4107CFfFD2CCAddD91b66" alt="QR BNB" />
+  </div>
+
+  <div class="wallet">
+    <div class="details">
+      <div class="currency">دوجكوين (DOGE)</div>
+      <div class="address" onclick="copyToClipboard('DEUCaA1i45k349RcaXyzBrDcQFNxrYkeFy')">DEUCaA1i45k349RcaXyzBrDcQFNxrYkeFy</div>
+    </div>
+    <img class="qr" src="https://chart.googleapis.com/chart?chs=150x150&cht=qr&chl=DEUCaA1i45k349RcaXyzBrDcQFNxrYkeFy" alt="QR DOGE" />
+  </div>
+
+  <div class="wallet">
+    <div class="details">
+      <div class="currency">كاردانو (ADA)</div>
+      <div class="address" onclick="copyToClipboard('addr1q8k6hwguatzrs7353nlk4q4f0m3yfq7j892ntp2as0svacnedr5w9sn5ckgvfh8tlsf0x59gm565d88rws9vdrqfe4gqwepec8')">addr1q8k6hwguatzrs7353nlk4q4f0m3yfq7j892ntp2as0svacnedr5w9sn5ckgvfh8tlsf0x59gm565d88rws9vdrqfe4gqwepec8</div>
+    </div>
+    <img class="qr" src="https://chart.googleapis.com/chart?chs=150x150&cht=qr&chl=addr1q8k6hwguatzrs7353nlk4q4f0m3yfq7j892ntp2as0svacnedr5w9sn5ckgvfh8tlsf0x59gm565d88rws9vdrqfe4gqwepec8" alt="QR ADA" />
+  </div>
+
+  <footer>
+    شكراً لدعمكم الكريم! نسأل الله الشفاء لوسام <br />
+    للمزيد من المعلومات أو التواصل: <a href="mailto:donatewessam@gmail.com">donatewessam@gmail.com</a>
+  </footer>
+
+  <script>
+    function copyToClipboard(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        alert('تم نسخ العنوان: ' + text);
+      }, () => {
+        alert('فشل في نسخ العنوان');
+      });
+    }
+  </script>
+</body>
+</html>
